@@ -1,0 +1,94 @@
+
+@media (max-width: 1200px) {
+  .guides-grid    { grid-template-columns: repeat(2, 1fr); }
+  .cats-grid      { grid-template-columns: repeat(3, 1fr); }
+  .footer-grid    { grid-template-columns: 1fr 1fr; gap: 40px; }
+}
+
+/* ─── 960px ─── */
+@media (max-width: 960px) {
+  .section-pad    { padding-top: 80px; padding-bottom: 80px; }
+
+  .featured-layout { grid-template-columns: 1fr; }
+  .featured-main   { grid-row: unset; }
+
+  .faq-wrap        { grid-template-columns: 1fr; }
+  .faq-visual      { display: none; }
+
+  .contact-layout  { grid-template-columns: 1fr; gap: 40px; }
+
+  .tuts-grid       { grid-template-columns: repeat(2, 1fr); }
+
+  .timeline-layout { max-width: 100%; }
+
+  .nav-links       { display: none; }
+  .nav-menu-btn    { display: flex; }
+}
+
+/* ─── 768px ─── */
+@media (max-width: 768px) {
+  .guides-grid     { grid-template-columns: 1fr; }
+  .cats-grid       { grid-template-columns: repeat(2, 1fr); }
+
+  .form-row        { grid-template-columns: 1fr; }
+
+  .section-hd      { flex-direction: column; align-items: flex-start; gap: 16px; }
+
+  .footer-grid     { grid-template-columns: 1fr; gap: 32px; }
+  .footer-bottom   { flex-direction: column; text-align: center; }
+
+  /* Timeline mobile: stacked cards */
+  .timeline-line   { display: none; }
+  .timeline-item   { flex-direction: column !important; gap: 0; padding-bottom: 16px; }
+  .timeline-node   { display: none; }
+  .timeline-content { width: 100%; }
+
+  /* Pills wrap on mobile */
+  .pills-grid      { gap: 8px; }
+  .tech-pill       { font-size: 12.5px; padding: 8px 14px; }
+}
+
+/* ─── 600px ─── */
+@media (max-width: 600px) {
+  .section-pad     { padding-top: 64px; padding-bottom: 64px; }
+  .tuts-grid       { grid-template-columns: 1fr; }
+  .cats-grid       { grid-template-columns: repeat(2, 1fr); }
+
+  .art-img-main    { height: 200px; }
+  .art-img-sm      { height: 140px; }
+
+  .hero-stats      { flex-wrap: wrap; gap: 20px 32px; }
+
+  #back-top        { bottom: 20px; right: 20px !important; left: unset !important; }
+}
+
+/* ─── 400px ─── */
+@media (max-width: 400px) {
+  .cats-grid { grid-template-columns: 1fr 1fr; }
+  .hero-badge { font-size: 11px; }
+}
+
+/* ─── LIGHT MODE OVERRIDES ─── */
+[data-theme="light"] .art-card { background: #fff; }
+[data-theme="light"] .guide-card { background: #fff; }
+[data-theme="light"] .timeline-content { background: #fff; }
+[data-theme="light"] .faq-item { background: #fff; }
+[data-theme="light"] .cinfo-item { background: #fff; }
+[data-theme="light"] .tech-pill { background: #fff; }
+[data-theme="light"] .hero-chip { background: #fff; }
+[data-theme="light"] .orbit-center { background: linear-gradient(135deg, #fff, #f1f5f9); }
+
+[data-theme="light"] .art-card:hover,
+[data-theme="light"] .guide-card:hover { box-shadow: 0 20px 50px rgba(0,0,0,0.1); }
+
+/* ─── REDUCED MOTION ─── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+  .reveal, .reveal-left, .reveal-right, .reveal-scale {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
